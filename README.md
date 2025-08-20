@@ -1,0 +1,1 @@
+# deshabilitar-el-estado-C6-de-forma-persistente-mediante-un-servicio-systemd
